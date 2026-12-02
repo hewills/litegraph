@@ -4,6 +4,9 @@ Upload a SQLite or DuckDB database and get a plain-English analysis of what's in
 
 Built with FastAPI (Python), React, and Claude. I built it to explore the 700K+ Eugene Police dispatch records collected by my [EPD-Scraper](https://github.com/hewills/EPD-Scraper) pipeline, and it works on any SQLite or DuckDB file.
 
+<img width="928" height="478" alt="chart" src="https://github.com/user-attachments/assets/a1f0dfa7-c04d-4aa8-9272-c5d6909e1981" />
+
+<img width="926" height="255" alt="analysis" src="https://github.com/user-attachments/assets/e4643975-87f2-458b-a921-fb94918f369c" />
 ---
 
 ## How it works
