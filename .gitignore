@@ -1,0 +1,26 @@
+# Secrets: never commit
+.env
+*.env
+!.env.example
+
+# Databases: large, and may contain other people's data
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.wal
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node / build output
+node_modules/
+dist/
+
+# Local scratch files (not part of the app)
+backend/main_old.py
+backend/test.py
+run.sh
